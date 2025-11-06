@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+
+    <!-- ✅ AQUÍ ESTÁ EL ARREGLO IMPORTANTE -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ✅ MISMA BARRA QUE TUS OTRAS PÁGINAS -->
+    <header>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="servicios.html">Habilidades/Servicios</a></li>
+                <li><a class="activo" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contacto-container">
+        <h1>Contacto</h1>
+        <p class="contacto-descripcion">
+            Si deseas ponerte en contacto conmigo, puedes usar el siguiente formulario:
+        </p>
+
+        <form class="contacto-form" action="https://formsubmit.co/rjurado5432@utm.edu.ec" method="POST">
+            
+            <label>Nombre completo</label>
+            <input type="text" name="name" placeholder="Tu nombre" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" name="email" placeholder="Tu correo" required>
+
+            <label>Asunto</label>
+            <input type="text" name="subject" placeholder="Motivo del mensaje" required>
+
+            <label>Mensaje</label>
+            <textarea name="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar Mensaje</button>
+
+            <!-- ✅ Evita spam -->
+            <input type="hidden" name="_captcha" value="false">
+        </form>
+    </main>
+
+</body>
+</html>
+

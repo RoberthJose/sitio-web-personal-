@@ -1,0 +1,290 @@
+/* ==============================
+   General
+============================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8; /* Fondo uniforme para todas las páginas */
+    color: #000;
+}
+
+header {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.nav-list li {
+    margin: 0 15px;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+.nav-list li a:hover,
+.nav-list li a.activo {
+    background-color: #ddd;
+    border-radius: 8px;
+}
+
+/* ==============================
+   Sección Inicio
+============================== */
+.inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* centrado vertical */
+    flex-direction: column;
+    text-align: center;
+    min-height: 100vh;
+    background-color: #f0f4f8;
+    padding-top: 80px;
+}
+
+.inicio .foto-perfil {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.inicio h1 .nombre {
+    font-weight: bold;
+    color: #000;
+}
+
+.inicio .descripcion {
+    font-size: 18px;
+    color: #000;
+    max-width: 700px;
+    margin: 10px auto 0 auto;
+}
+
+/* ==============================
+   Sobre mí
+============================== */
+.sobre-mi-container {
+    max-width: 900px;
+    margin: 120px auto 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-box,
+.descripcion-box {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.info-box h2,
+.descripcion-box h2 {
+    font-weight: bold;
+    color: #000;
+}
+
+.info-grid p {
+    margin: 8px 0;
+}
+
+/* ==============================
+   Portafolio
+============================== */
+.portafolio-container {
+    max-width: 1200px;
+    margin: 120px auto 50px auto;
+}
+
+.portafolio-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* 5 columnas */
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.proyecto-card {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 15px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+.proyecto-card h3 {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.proyecto-card p {
+    margin: 4px 0;
+}
+
+/* ==============================
+   Servicios / Habilidades
+============================== */
+.servicios-container {
+    max-width: 1000px;
+    margin: 120px auto 50px auto;
+}
+
+.servicios-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+    color: #000;
+}
+
+.servicios-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.servicios-box {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.servicios-box h2 {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.servicios-box ul {
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+}
+
+.servicios-box ul li {
+    margin-bottom: 6px;
+}
+
+/* ==============================
+   CONTACTO (Minimalista Elegante ✨)
+============================== */
+.contacto-container {
+    max-width: 900px;
+    margin: 120px auto 50px auto;
+    text-align: center;
+}
+
+.contacto-container h1 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contacto-descripcion {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    font-size: 17px;
+}
+
+.contacto-form {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.contacto-form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.contacto-form textarea {
+    height: 130px;
+    resize: none;
+}
+
+.contacto-form button {
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #000;
+    cursor: pointer;
+    background-color: #ddd;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contacto-form button:hover {
+    background-color: #bbb;
+}
+
+.contacto-info {
+    margin-top: 25px;
+    font-size: 17px;
+    text-align: left;
+}
+
+.btn-whatsapp {
+    display: block;
+    margin-top: 15px;
+    padding: 12px;
+    text-align: center;
+    background-color: #25D366;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1fad52;
+}
